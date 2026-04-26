@@ -1,0 +1,1 @@
+# No external dependencies required. All operations use Python standard library.
